@@ -1,0 +1,15 @@
+{
+  "name": "FichasOP Ordem Paranormal",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Abre o FichasOP (fichas de Ordem Paranormal) dentro do Owlbear, sem precisar de outra aba.",
+  "author": "@mestremxrpg no Youtube",
+  "icon": "https://emixiszao.github.io/fichasop-owlbear/icon.svg",
+  "action": {
+    "title": "FichasOP",
+    "icon": "https://emixiszao.github.io/fichasop-owlbear/icon.svg",
+    "popover": "https://emixiszao.github.io/fichasop-owlbear/index.html",
+    "width": 300,
+    "height": 230
+  }
+}
